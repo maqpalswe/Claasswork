@@ -215,3 +215,16 @@ if pagoda == "Jawin":
     print("Uyde oynaysiz")
 else:
     print("Ura dalada oynaymiz")
+
+
+#C=1
+
+mawsim = ('Bahar', 'Jaz', 'qis', 'kuz')
+print(mawsim)
+
+#C=2
+nambers = (1, 'a', 3, 4,5)
+namber = list(nambers)
+namber[1] = 2
+print(namber)
+    
