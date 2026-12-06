@@ -262,3 +262,15 @@ car = {'brend': 'BMW', 'model': 'X5', 'year': 2020, 'year': 2024}
 car['color'] = 'black'
 print(car)
 
+#C=3
+product = {
+    'name': 'Laptop',
+    'price': 800,
+    'brend': 'HP',
+    'color': 'Sliver',
+    'price': 500
+}
+
+print(product.pop('color'))
+print(product.get('brend'))
+print(product)
