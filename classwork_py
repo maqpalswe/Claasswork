@@ -203,6 +203,20 @@ for a in range(len(names)):
 print(names)
 
 
+def sovga_tekshir(jami):
+    """
+     Savdani tekserip bar ya joq dep aytadi
+    """
+    if jami >= 100_000:
+        print("Savga bor")
+    else:
+        print("Savga yoq")    
+
+sovga_tekshir(120_000)
+sovga_tekshir(40_000)
+print(sovga_tekshir.__doc__)
+
+
 age = 18
 if age > 16:
     print("Onda sen passport algan ekensen")
