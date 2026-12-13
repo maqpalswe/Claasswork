@@ -288,3 +288,10 @@ product = {
 print(product.pop('color'))
 print(product.get('brend'))
 print(product)
+
+#C--1
+def navbat(*xoridorlar):
+    for xoridar in xoridorlar:
+        print(f"Navot {xoridar}")
+
+navbat("Ali", "Vali", "Gul")
