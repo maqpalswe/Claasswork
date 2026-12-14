@@ -295,3 +295,14 @@ def navbat(*xoridorlar):
         print(f"Navot {xoridar}")
 
 navbat("Ali", "Vali", "Gul")
+
+#C-1
+def malumat(**kwargs):
+    keys = kwargs.keys()
+    for key in keys:
+        print(f"(key): {kwargs[key]}")
+    
+
+
+malumat(fan="Maatematika", baho=5, oqituvchi="Karimov", maktab=5)
+
