@@ -301,6 +301,15 @@ def malumat(**kwargs):
     keys = kwargs.keys()
     for key in keys:
         print(f"(key): {kwargs[key]}")
+
+
+raqam = {1, 2, 3}
+raqam.add(4)
+
+raqam1 = [5,6]
+raqam.update(raqam1)
+raqam.discard(10)
+
     
 
 
